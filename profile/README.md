@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.cattomato-libs:Alh:2.0.0'
+    implementation 'com.github.cattomato-libs:Alh:2.0.1'
     implementation 'com.github.cattomato-libs:Oah:2.2.0'
 }
 ```
